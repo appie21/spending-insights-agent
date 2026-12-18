@@ -1,0 +1,14 @@
+*.cmd.log
+*.err
+*.flag
+*.log
+.gradle/
+.idea/
+.kotlin/
+ask1.txt
+build/
+done.flag
+dump.json
+local.properties
+test.log
+try.*
